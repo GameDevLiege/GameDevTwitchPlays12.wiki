@@ -1,12 +1,14 @@
 # Moles
 
+## Game design
+-[ Liens vers le document->]()
+
 A | B | C 
 --- | --- | ---
 Project management
-Integration
-
-Physics
-Game Design
+Integration 
+Physics 
+Game Design 
 
 
 [BARUDY	Diego](https://www.linkedin.com/in/diego-barudy-65b4a6aa/) | [JARDON	Tristan](https://www.linkedin.com/in/tristan-jardon/) | [GENGLER	Corentin](https://www.linkedin.com/in/corentin-gengler/)    
