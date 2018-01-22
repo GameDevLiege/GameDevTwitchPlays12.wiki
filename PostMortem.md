@@ -9,7 +9,7 @@
 * Inspiration depuis références graphiques
 * Répartition des tâches par départements
 
-## - (moins, pour les abrutis)
+## - (moins, pour les abrutis qui n'auraient pas compris (comme Jérôme))
 * Travail d'architecture à améliorer
 * Besoin d'une découpe de version dans le GDD
 * Ne pas être trop ambitieux si la deadline est proche
